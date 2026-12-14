@@ -56,7 +56,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 {BUSINESS.name.toUpperCase()}
               </span>
               <span className="text-[9px] tracking-wider uppercase text-[#A87952] font-bold mt-0.5 whitespace-nowrap">
-                UPPER BAZAR
+                FINGERPOST
               </span>
             </div>
 

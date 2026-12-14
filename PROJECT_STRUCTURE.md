@@ -6,7 +6,7 @@
 
 ## 1. Purpose
 
-**West Coast Bakery** (Upper Bazar; famous for traditional sweet & salted Varkey) — a front-end-only e-commerce storefront for an Ooty (Nilgiris) heritage bakery (est. 1928). It sells Varkey (crispy layered biscuit), cookies, cakes, rusks and gift hampers.
+**Ooties Varkey Factory** (Fingerpost; famous for Ooty Varkey and bakery snacks) — a front-end-only e-commerce storefront for an Ooty (Nilgiris) heritage bakery (est. 1928). It sells Varkey (crispy layered biscuit), cookies, cakes, rusks and gift hampers.
 
 - Learning / demo project: **no backend, no real payments**. Orders and payments are mocked.
 - Only persistence: cart in `localStorage` (key `nilgiri_varkey_cart`).
