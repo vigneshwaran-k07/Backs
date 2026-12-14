@@ -6,7 +6,7 @@
 
 ## 1. Purpose
 
-**The Nilgiri Varkey Co.** — a front-end-only e-commerce storefront for an Ooty (Nilgiris) heritage bakery (est. 1928). It sells Varkey (crispy layered biscuit), cookies, cakes, rusks and gift hampers.
+**West Coast Bakery** (Upper Bazar; famous for traditional sweet & salted Varkey) — a front-end-only e-commerce storefront for an Ooty (Nilgiris) heritage bakery (est. 1928). It sells Varkey (crispy layered biscuit), cookies, cakes, rusks and gift hampers.
 
 - Learning / demo project: **no backend, no real payments**. Orders and payments are mocked.
 - Only persistence: cart in `localStorage` (key `nilgiri_varkey_cart`).
@@ -54,6 +54,7 @@ Learning E com/
     ├── main.tsx            # ReactDOM root, imports index.css, renders <App/>
     ├── App.tsx             # Provider tree, AppShell layout, routes, HomePage
     ├── index.css           # Tailwind layers, scrollbars, marquee/float/glow animations
+    ├── config/business.ts  # Brand name, address, phone, tagline (single source of truth)
     ├── types/index.ts      # Product, CartItem, ShippingDetails, Order, PaymentMethod, ProductCategory
     ├── data/products.ts    # CATEGORIES + PRODUCTS (static catalog, Unsplash images)
     ├── context/

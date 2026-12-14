@@ -1,5 +1,6 @@
 import React from 'react';
 import { Sparkles, Truck, Phone } from 'lucide-react';
+import { BUSINESS } from '../config/business';
 
 export const AnnouncementBar: React.FC = () => {
   return (
@@ -63,7 +64,7 @@ export const AnnouncementBar: React.FC = () => {
           </span>
           <span className="hidden md:flex items-center gap-1 border-l border-[#A87952]/40 pl-4">
             <Phone className="w-3 h-3 text-[#C69A55]" />
-            Ooty Hotline: +91 94882 19280
+            <a href={BUSINESS.phoneHref} className="hover:text-[#C69A55]">Call: {BUSINESS.phone}</a>
           </span>
         </div>
       </div>

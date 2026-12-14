@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { MapPin, Phone, Mail, Clock, ArrowRight } from 'lucide-react';
 import { useToast } from '../context/ToastContext';
+import { BUSINESS } from '../config/business';
 
 export const Footer: React.FC = () => {
   const { showToast } = useToast();
@@ -65,10 +66,10 @@ export const Footer: React.FC = () => {
               </div>
               <div>
                 <span className="font-serif text-xl font-black tracking-tight text-[#FFF9F0]">
-                  THE NILGIRI VARKEY CO.
+                  {BUSINESS.name.toUpperCase()}
                 </span>
                 <p className="text-[10px] tracking-widest uppercase text-[#C69A55] font-semibold">
-                  Heritage Bakehouse Since 1928
+                  Famous for {BUSINESS.famousFor}
                 </p>
               </div>
             </div>
@@ -114,15 +115,8 @@ export const Footer: React.FC = () => {
               <div className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-[#C69A55] shrink-0 mt-0.5" />
                 <span>
-                  <strong>Flagship Bakehouse:</strong><br />
-                  Commercial Road, Charring Cross, Ooty, The Nilgiris - 643001
-                </span>
-              </div>
-              <div className="flex items-start gap-2">
-                <MapPin className="w-4 h-4 text-[#C69A55] shrink-0 mt-0.5" />
-                <span>
-                  <strong>Coonoor Tea Room:</strong><br />
-                  Sim's Park Road, Coonoor - 643101
+                  <strong>{BUSINESS.name}:</strong><br />
+                  {BUSINESS.address}
                 </span>
               </div>
               <div className="flex items-center gap-2">
@@ -140,7 +134,7 @@ export const Footer: React.FC = () => {
             <div className="space-y-2 text-xs text-[#F7EBD7]/80">
               <div className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-[#C69A55] shrink-0" />
-                <span>+91 94882 19280 / 0423-2441928</span>
+                <a href={BUSINESS.phoneHref} className="hover:text-[#C69A55]">+91 {BUSINESS.phone}</a>
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-[#C69A55] shrink-0" />
@@ -160,7 +154,7 @@ export const Footer: React.FC = () => {
 
         {/* Bottom Bar: Copyright & Compliance */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#F7EBD7]/60">
-          <p>© {new Date().getFullYear()} The Nilgiri Varkey Co. All rights reserved. FSSAI Lic. No. 12419014000321.</p>
+          <p>© {new Date().getFullYear()} {BUSINESS.name}. All rights reserved. FSSAI Lic. No. 12419014000321.</p>
           <div className="flex items-center gap-4 text-[11px]">
             <span className="hover:text-[#C69A55] transition-colors cursor-pointer">FSSAI Certified</span>
             <span>•</span>

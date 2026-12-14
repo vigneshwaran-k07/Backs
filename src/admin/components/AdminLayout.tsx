@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { NavLink, Outlet, Link } from 'react-router-dom';
+import { BUSINESS } from '../../config/business';
 import { LayoutDashboard, Package, Truck, Store, Menu, X } from 'lucide-react';
 
 const NAV = [
@@ -16,7 +17,7 @@ export const AdminLayout: React.FC = () => {
       <div className="h-16 px-5 flex items-center gap-3 border-b border-[#C69A55]/20">
         <div className="w-9 h-9 rounded-full bg-[#FFF9F0] border-2 border-[#C69A55] flex items-center justify-center">🥐</div>
         <div className="leading-tight">
-          <p className="font-serif font-black text-sm">Nilgiri Varkey</p>
+          <p className="font-serif font-black text-sm">{BUSINESS.name}</p>
           <p className="text-[10px] uppercase tracking-widest text-[#C69A55] font-bold">Admin Console</p>
         </div>
       </div>

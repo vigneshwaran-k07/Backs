@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ShoppingBag, Menu, X, Sparkles, Award } from 'lucide-react';
 import { useCart } from '../context/CartContext';
+import { BUSINESS } from '../config/business';
 
 interface NavbarProps {
   onNavigateSection: (sectionId: string) => void;
@@ -52,10 +53,10 @@ export const Navbar: React.FC<NavbarProps> = ({
             {/* Mobile clean view (Fits on every phone with 0 truncation) */}
             <div className="sm:hidden flex flex-col justify-center leading-none">
               <span className="font-serif text-sm font-black tracking-tight text-[#3B241C] whitespace-nowrap group-hover:text-[#70452F] transition-colors">
-                NILGIRI VARKEY
+                {BUSINESS.name.toUpperCase()}
               </span>
               <span className="text-[9px] tracking-wider uppercase text-[#A87952] font-bold mt-0.5 whitespace-nowrap">
-                ESTD 1928 • OOTY
+                UPPER BAZAR
               </span>
             </div>
 
@@ -63,14 +64,14 @@ export const Navbar: React.FC<NavbarProps> = ({
             <div className="hidden sm:flex flex-col justify-center">
               <div className="flex items-center gap-1.5 leading-tight">
                 <span className="font-serif text-lg lg:text-xl font-black tracking-tight text-[#3B241C] whitespace-nowrap group-hover:text-[#70452F] transition-colors">
-                  THE NILGIRI VARKEY CO.
+                  {BUSINESS.name.toUpperCase()}
                 </span>
                 <span className="text-[9px] bg-[#C69A55]/20 text-[#70452F] font-bold px-1.5 py-0.2 rounded border border-[#C69A55]/40 leading-normal shrink-0">
                   1928
                 </span>
               </div>
               <p className="text-[10px] sm:text-[11px] tracking-widest uppercase text-[#A87952] font-semibold whitespace-nowrap">
-                Authentic Ooty Wood-Fired Bakehouse
+                Famous for {BUSINESS.famousFor}
               </p>
             </div>
           </div>
